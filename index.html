@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a23">
+  <meta name="description" content="Un petit atlas de tout ce qui rend Andy inoubliable.">
+  <title>Andy — Un petit atlas du cœur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-light" aria-hidden="true"></div>
+  <div class="story-progress" aria-hidden="true"><span></span></div>
+
+  <nav class="chapter-nav" aria-label="Pages">
+    <button class="chapter-dot active" data-page="0" aria-label="Page 1" aria-current="step"><span>01</span></button>
+    <button class="chapter-dot" data-page="1" aria-label="Page 2"><span>02</span></button>
+    <button class="chapter-dot" data-page="2" aria-label="Page 3"><span>03</span></button>
+    <button class="chapter-dot" data-page="3" aria-label="Page 4"><span>04</span></button>
+  </nav>
+
+  <main class="story">
+    <section class="page page-one active" data-chapter="0">
+      <div class="page-copy">
+        <p class="eyebrow">Atlas personnel · chapitre 01</p>
+        <h1>Andy, tu fais du<br><em>monde un endroit doux.</em></h1>
+        <p class="lede">Il y a des rencontres qui changent la couleur des jours. La tienne a mis un peu d’or dans les miens.</p>
+        <button class="rose-button next-page" type="button">
+          <span>Suivre les étoiles</span>
+          <b aria-hidden="true">→</b>
+        </button>
+      </div>
+
+      <div class="moon-composition" aria-hidden="true">
+        <div class="moon"><span>A</span></div>
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="portrait-frame">
+          <div class="portrait-shape">
+            <span class="portrait-sun"></span>
+            <span class="portrait-silhouette"></span>
+          </div>
+        </div>
+        <span class="star star-a">✦</span>
+        <span class="star star-b">·</span>
+        <span class="star star-c">✦</span>
+      </div>
+
+      <div class="page-number">01 <span>/ 04</span></div>
+      <p class="scroll-cue">Faire défiler <span></span></p>
+    </section>
+
+    <section class="page page-two" data-chapter="1">
+      <header class="chapter-heading">
+        <p class="eyebrow">Coordonnées du bonheur · chapitre 02</p>
+        <h2>Les détails qui font<br><em>toute la différence.</em></h2>
+      </header>
+
+      <div class="reason-grid">
+        <article class="reason-card" tabindex="0" role="button" aria-pressed="false" aria-label="Découvrir une note sur ton rire">
+          <span class="reason-index">01</span>
+          <div class="reason-art heart-art" aria-hidden="true"><span>♥</span></div>
+          <h3>Ton rire</h3>
+          <p>Il trouve toujours le chemin jusqu’à moi.</p>
+          <span class="reason-note">Même les journées ordinaires deviennent des souvenirs.</span>
+        </article>
+        <article class="reason-card" tabindex="0" role="button" aria-pressed="false" aria-label="Découvrir une note sur ton énergie">
+          <span class="reason-index">02</span>
+          <div class="reason-art star-art" aria-hidden="true"><span>✦</span></div>
+          <h3>Ton énergie</h3>
+          <p>Cette façon bien à toi d’allumer la pièce.</p>
+          <span class="reason-note">Tu rends les endroits familiers un peu plus vivants.</span>
+        </article>
+        <article class="reason-card" tabindex="0" role="button" aria-pressed="false" aria-label="Découvrir une note sur ta présence">
+          <span class="reason-index">03</span>
+          <div class="reason-art flower-art" aria-hidden="true"><span>❀</span></div>
+          <h3>Ta présence</h3>
+          <p>Le calme qui arrive quand tu es là.</p>
+          <span class="reason-note">Parfois, les meilleurs mots sont simplement « je suis là ».</span>
+        </article>
+        <article class="reason-card" tabindex="0" role="button" aria-pressed="false" aria-label="Découvrir une note sur nos aventures">
+          <span class="reason-index">04</span>
+          <div class="reason-art infinity-art" aria-hidden="true"><span>∞</span></div>
+          <h3>Nos aventures</h3>
+          <p>Les chapitres qu’on n’a pas encore écrits.</p>
+          <span class="reason-note">J’ai hâte de découvrir la suite, un moment à la fois.</span>
+        </article>
+      </div>
+
+      <button class="round-next next-page" type="button" aria-label="Page suivante">↓</button>
+      <div class="page-number">02 <span>/ 04</span></div>
+    </section>
+
+    <section class="page page-three" data-chapter="2">
+      <div class="constellation" aria-hidden="true">
+        <svg viewBox="0 0 620 620">
+          <path d="M70 430 C150 350 182 405 244 278 S360 180 410 250 S500 310 554 156" />
+          <g class="constellation-stars">
+            <circle cx="70" cy="430" r="5"/><circle cx="244" cy="278" r="7"/><circle cx="410" cy="250" r="5"/><circle cx="554" cy="156" r="8"/>
+          </g>
+        </svg>
+        <div class="name-star">A</div>
+      </div>
+
+      <div class="promise-copy">
+        <p class="eyebrow">Promesses en orbite · chapitre 03</p>
+        <h2>Pas besoin de grands mots<br><em>pour être là.</em></h2>
+
+        <div class="promise-list">
+          <button type="button" aria-expanded="false" data-promise="être là dans les grands jours comme dans les plus calmes">
+            <span>01</span><strong>Je serai là</strong><i>+</i>
+          </button>
+          <button type="button" aria-expanded="false" data-promise="faire des milliers de nouveaux souvenirs avec toi">
+            <span>02</span><strong>Je garderai nos souvenirs</strong><i>+</i>
+          </button>
+          <button type="button" aria-expanded="false" data-promise="te rappeler chaque jour combien tu es précieux">
+            <span>03</span><strong>Je te choisis</strong><i>+</i>
+          </button>
+        </div>
+
+        <div class="promise-reveal" aria-live="polite"></div>
+      </div>
+
+      <button class="round-next next-page" type="button" aria-label="Page suivante">↓</button>
+      <div class="page-number">03 <span>/ 04</span></div>
+    </section>
+
+    <section class="page page-four" data-chapter="3">
+      <div class="petal-field" aria-hidden="true"></div>
+      <div class="final-envelope" id="finalEnvelope">
+        <div class="seal">♥</div>
+        <p class="eyebrow">Dernière escale · chapitre 04</p>
+        <h2>La plus belle partie<br><em>reste à écrire.</em></h2>
+        <p class="final-message">Et si l’aventure continue, j’espère qu’on gardera toujours un peu de place pour l’inattendu — et beaucoup pour nous.</p>
+
+        <div class="hug-counter">
+          <button id="loveButton" type="button" aria-label="Envoyer de l’amour">
+            <span class="love-core">♥</span>
+            <span id="loveCount">0</span>
+          </button>
+          <p>Envoie un petit signal dans l’univers</p>
+        </div>
+
+        <button class="rose-button" id="openHeart" type="button">
+          <span>Lire le dernier message</span>
+          <b aria-hidden="true">♥</b>
+        </button>
+      </div>
+
+      <dialog class="love-dialog" id="loveDialog">
+        <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+        <div class="dialog-spark">✦</div>
+        <p class="eyebrow">Message reçu, Andy</p>
+        <h2>Parmi toutes les routes,<br><em>je choisirais la nôtre.</em></h2>
+        <p>Merci d’être cette belle surprise que la vie n’avait pas annoncée.</p>
+        <div class="dialog-signature">À suivre, avec toi <span>✦</span></div>
+      </dialog>
+
+      <div class="page-number">04 <span>/ 04</span></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
